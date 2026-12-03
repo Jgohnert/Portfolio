@@ -158,5 +158,85 @@
                 }
             ]
         }
+    ],
+    "practice-easy-mobile": [
+        {
+            "images": [
+                {
+                    "img": "images/practice-easy-app/Slide1.PNG",
+                    "alt": "Practice Easy app by Joanna Gohnert"
+                },
+                {
+                    "img": "images/practice-easy-app/Slide2.PNG",
+                    "alt": "Practice Easy is an app that helps pianists plan and track their daily practice time."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide3.PNG",
+                    "alt": "Make practicing easier and less stressful by letting users choose how much time they can spare to practice each day."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide4.PNG",
+                    "alt": "I interviewed five people who play the piano."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide5.PNG",
+                    "alt": "Jessica is a mother and English teacher who needs a quick and easy way to find songs and practice so she can better manage her time."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide6.PNG",
+                    "alt": "This user journey map follows Jessica as she begins her piano practice plan."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide7.PNG",
+                    "alt": "Paper wireframes. My goal was a simple home screen design that keeps the page focused on the most important content."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide8.PNG",
+                    "alt": "Digital wireframes. The main task on the home screen is starting a new practice plan, so the button to start is near the top, with a short explanation below it."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide9.PNG",
+                    "alt": "Digital wireframes. This wireframe organizes the user's main tasks from top to bottom, with a heading above each step for clarity."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide10.PNG",
+                    "alt": "Low-fidelity prototype. The user taps Start new practice, selects a time and a song, then taps Start practice. On the practice screen, they tap Start to begin the timer and Done when finished. The next screen shows their progress, and users can search for music to add to their favorites.",
+                    "link": "https://www.figma.com/proto/C54yhpYpvJvcIn1pHBBsr8/Final-Project?node-id=6-66&t=bqAKbPhS8m56Gp5n-1&scaling=scale-down&content-scaling=fixed&page-id=6%3A65&starting-point-node-id=23%3A647"
+                },
+                {
+                    "img": "images/practice-easy-app/Slide11.PNG",
+                    "alt": "I ran two rounds of usability studies on the low-fidelity prototype. Participants found it easy to use, and their feedback showed ways to improve it."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide12.PNG",
+                    "alt": "Mockups. My goal was to make the home screen clearer."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide13.PNG",
+                    "alt": "Mockups. I made progress clearer by adding the number of days practiced and today's progress."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide14.PNG",
+                    "alt": "Mockups"
+                },
+                {
+                    "img": "images/practice-easy-app/Slide15.PNG",
+                    "alt": "high-fidelity prototype.",
+                    "link": "https://www.figma.com/proto/C54yhpYpvJvcIn1pHBBsr8/Final-Project?node-id=23-1010&t=S0BKiTwPzzv09i7H-1&scaling=scale-down&content-scaling=fixed&page-id=23%3A1009&starting-point-node-id=62%3A1619."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide16.PNG",
+                    "alt": "Accessibility considerations. A check mark shows completed songs and a star shows favorites. Every main action is a green button. Every screen fits more content without making text too small to read."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide17.PNG",
+                    "alt": "Takeaways. A simple layout helps users most when their goal is to be productive."
+                },
+                {
+                    "img": "images/practice-easy-app/Slide18.PNG",
+                    "alt": "Thank you for reading! If you have feedback or questions, I’d love to hear from you. Feel free to contact me using this information. joannagohnert@gmail.com. 5077660547."
+                }
+            ]
+        }
     ]
 }
